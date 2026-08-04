@@ -5,13 +5,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Goodluck Oji | Frontend Developer</title>
+<title>Goodluck Oji | Fullstack Developer</title>
 
 <meta name="description"
-content="Frontend Developer specializing in HTML, CSS, JavaScript, React, PHP and Python.">
+content="Fullstack Developer specializing in HTML, CSS, JavaScript, React, PHP and Python.">
 
 <meta name="keywords"
-content="Frontend Developer, Portfolio, React Developer, HTML CSS JavaScript">
+content="Fullstack Developer, Portfolio, React Developer, HTML CSS JavaScript">
 
 <meta name="author" content="Goodluck Oji">
 
@@ -33,10 +33,10 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
 <body>
 
 <header>
-
+<!--THIS IS THE NAV SECTION-->
 <nav class="navbar">
 
-<a href="#home" class="logo">Goodluck<span>.</span></a>
+<a href="#home" class="logo">Goodluck<i class="fa-brands fa-apple"></i></a>
 
 <button type="button" class="nav-toggle" aria-label="Toggle navigation">
 <span></span>
@@ -46,13 +46,14 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
 <li><a href="#home">Home</a></li>
 <li><a href="#about">About</a></li>
 <li><a href="#skills">Skills</a></li>
+<li><a href="#education">Educaion</a></li>
 <li><a href="#services">Services</a></li>
 <li><a href="#projects">Projects</a></li>
 <li><a href="#contact">Contact</a></li>
 </ul>
 
 <div class="nav-actions">
-  <a href="files/Goodluck_Oji_CV.pdf" class="btn btn-cta" download>Download CV</a>
+  <a href="./files/Oji_Goodluck_CV.pdf" class="btn btn-cta" download>Download CV</a>
   <button type="button" class="theme-toggle" aria-label="Toggle theme">
     <i class="fas fa-moon"></i>
   </button>
@@ -61,16 +62,16 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
 </nav>
 
 </header>
-
+<!--THIS IS THE HOME SECTION-->
 <section id="home" class="hero">
 
 <div class="hero-text">
 <marquee style="padding-bottom: 30px;">
-<h3>I am a fullstack developer</h3>
+<h2>I am a fullstack developer</h2>
 </marquee>
 <h4>Hello, I'm</h4>
 
-<h1>Goodluck Oji</h1>
+<h1 style="font-size: xx-large;">Goodluck Oji</h1>
 <h2>i'm a </h2>
 <span class="cd-words-wrapper" style="font-size: xx-large;">
 <b class="is-visible">Developer.</b> 
@@ -100,30 +101,33 @@ Hire Me
 </a>
 
 </div>
-
+<br>
 <div class="socials">
  <a href="https://github.com/goodluck-5" target="_blank"><i class="fab fa-github"></i></a>
-            <a href="https://www.linkedin.com/in/goodluck-oji/" target="_blank"><i class="fab fa-linkedin"></i></a>
-            <a href="https://www.facebook.com/GOJI FOOTWEAR" target="_blank"><i class="fab fa-facebook"></i></a>
-            <a href="https://twitter.com/GOJI FOOTWEAR" target="_blank"><i class="fab fa-twitter"></i></a>
-              <a href="https://tiktok.com/GOJI FOOTWEAR" target="_blank"><i class="fab fa-tiktok"></i></a>
-                <a href="https://instagram.com/GOJI FOOTWEAR" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.linkedin.com/in/goodluck-oji/"><i class="fab fa-linkedin"></i></a>
+            <a href="https://www.facebook.com/G OJI FOOTWEAR"><i class="fab fa-facebook"></i></a>
+            <a href="https://twitter.com/G OJI FOOTWEAR"><i class="fab fa-twitter"></i></a>
+              <a href="https://tiktok.com/G OJI FOOTWEAR"><i class="fab fa-tiktok"></i></a>
+                <a href="https://instagram.com/G OJI FOOTWEAR"><i class="fab fa-instagram"></i></a>
+                                <a href="https://wa.me/+2348062223602"><i class="fab fa-whatsapp"></i></a>
+
 </div>
 
 </div>
 
 <div class="hero-image">
 
-<img src="./IMG/IMG-20260718-WA0007.jpg" alt="personal portfolio picture">
+<img src="./IMG/portfoliopics.png" alt="personal portfolio picture">
 
 </div>
 
 </section>
 
 <main>
+    <!--THIS IS THE ABOUT SECTION-->
 <section id="about">
 
-<h2>About Me</h2>
+<h2 style="text-align: center;">About Me</h2>
 
 <div class="about-layout">
 
@@ -167,18 +171,15 @@ Hire Me
 </div>
 
 </section>
+<!--THIS IS THE SKILL SECTION-->
 <section id="skills">
 
-<h2>Skills</h2>
+<h2 style="text-align: center;">Skills</h2>
 
 <div class="skills-layout">
 
 <div id="skills-panel" class="skills-column" tabindex="-1">
 
-<div class="skills-header" role="tablist" aria-label="Skills and education tabs">
-    <button type="button" id="skills-tab" class="tab-btn active" data-tab="skills" role="tab" aria-controls="skills-panel" aria-selected="true">Skills</button>
-    <button type="button" id="education-tab" class="tab-btn" data-tab="education" role="tab" aria-controls="education-panel" aria-selected="false">Education</button>
-</div>
 
 <div class="skills">
 
@@ -230,34 +231,103 @@ Hire Me
         <div style="width:80%"></div>
     </div>
 </button>
-
-</div>
-
-</div>
-
-<div id="education-panel" class="education-panel" tabindex="-1">
-    <h3>Education</h3>
-    <p>
-        I am committed to continuous growth through structured learning, practical projects, and hands-on experience in modern web technologies.
-    </p>
-    <div class="education-item">
-        <p><strong>Formal Learning</strong></p>
-        <p>Computer-related studies with a focus on problem solving, software fundamentals, and digital development.</p>
+<button type="button" class="skill">
+    <span>Shoe Making</span>
+    <div class="progress">
+        <div style="width:100%"></div>
     </div>
-    <div class="education-item">
-        <p><strong>Self-Driven Web Development</strong></p>
-        <p>Focused practice in HTML, CSS, JavaScript, React, responsive design, and front-end best practices.</p>
-    </div>
+</button>
 </div>
 
 </div>
+<!--THIS IS THE EDUCATION SECTION-->
+<section id="education" class="education-section">
+
+    <div class="container">
+
+        <h2 class="section-title">Education</h2>
+        <p class="section-subtitle">
+            My academic background and professional training.
+        </p>
+
+        <div class="education-wrapper">
+
+            <!-- Card 1 -->
+            <div class="education-card">
+
+                <span class="year">2021 - 2024</span>
+
+                <h3>Junior Secondary Education</h3>
+
+                <h4>Rabbi International School</h4>
+
+                <p>
+                    Completed my Junior Secondary education with a strong
+                    foundation in Mathematics, Science, and Information
+                    Technology.
+                </p>
+
+                <div class="certificate">
+                    📜 BECE Certificate
+                </div>
+
+            </div>
+
+            <!-- Card 2 -->
+
+            <div class="education-card">
+
+                <span class="year">2024 - Present</span>
+
+                <h3>Senior Secondary Education</h3>
+
+                <h4>Government Technical College Lagos, Agidingbi</h4>
+
+                <p>
+                    Currently pursuing my Senior Secondary education while
+                    improving my programming and technical skills.
+                </p>
+
+                <div class="certificate">
+                    🎓 WAEC (In Progress) &
+                    📜 NABTEB
+                </div>
+
+            </div>
+
+            <!-- Card 3 -->
+
+            <div class="education-card">
+
+                <span class="year">2025 - Present</span>
+
+                <h3>Industrial Training</h3>
+
+                <h4>EDU PRO SOLUTIONS</h4>
+
+                <p>
+                    Undergoing professional training in Web Development,
+                    Programming, Software Engineering, and real-world projects.
+                </p>
+
+                <div class="certificate">
+                    💻 Certified Programmer 
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
 
 </section>
 </section>
-
+<!--THIS IS THE SERVICES SECTION-->
 <section id="services">
 
-<h2>Services</h2>
+<h2 style="text-align: center;">Services</h2>
 
 <div class="cards">
 
@@ -306,10 +376,10 @@ Optimized for desktop, tablet, and mobile devices.
 </div>
 
 </section>
-
+<!--THIS IS THE PROJECT SECTION-->
 <section id="projects">
 
-<h2>Featured Projects</h2>
+<h2 style="text-align: center;">Featured Projects</h2>
 
 <div class="project-grid">
 
@@ -357,11 +427,11 @@ Responsive news paper website where latest news are found and read
 </div>
 
 </section>
-
+<!--THIS IS THE CONTACT SECTION-->
 <section id="contact">
 
     <div class="contact_details">
-        <img src="./IMG/IMG-2..png" alt="contact image">
+        <img src="./IMG/handshake.jpg" alt="contact image">
 
         <p>
             I am available for freelance work. Connect with me on any of my social platforms or send a direct message.
@@ -377,10 +447,13 @@ Responsive news paper website where latest news are found and read
         <div class="socials contact-socials">
             <a href="https://github.com/goodluck-5" target="_blank"><i class="fab fa-github"></i></a>
             <a href="https://www.linkedin.com/in/goodluck-oji/" target="_blank"><i class="fab fa-linkedin"></i></a>
-            <a href="https://www.facebook.com/GOJI FOOTWEAR" target="_blank"><i class="fab fa-facebook"></i></a>
-            <a href="https://twitter.com/GOJI FOOTWEAR" target="_blank"><i class="fab fa-twitter"></i></a>
-              <a href="https://tiktok.com/GOJI FOOTWEAR" target="_blank"><i class="fab fa-tiktok"></i></a>
-                <a href="https://instagram.com/GOJI FOOTWEAR" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.facebook.com/G OJI FOOTWEAR" target="_blank"><i class="fab fa-facebook"></i></a>
+            <a href="https://twitter.com/G OJI FOOTWEAR" target="_blank"><i class="fab fa-twitter"></i></a>
+              <a href="https://tiktok.com/G OJI FOOTWEAR" target="_blank"><i class="fab fa-tiktok"></i></a>
+                <a href="https://instagram.com/G OJI FOOTWEAR" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="mailto://Email.com/ojigoodluck5@gmail.com" target="_blank"> <i class="fa-solid fa-envelope"></i></a>
+                                                <a href="https://wa.me/+2348062223602"><i class="fab fa-whatsapp"></i></a>
+
         </div>
         </div>
         </div>
@@ -409,7 +482,7 @@ Responsive news paper website where latest news are found and read
 </main>
 
 <footer>
-<p style="padding-left: 500px;">&copy; 2026 Goodluck Oji. All Rights Reserved.</p>
+<p style="text-align: center;">&copy; 2026 Goodluck Oji. All Rights Reserved.</p>
 
 </footer>
 <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>

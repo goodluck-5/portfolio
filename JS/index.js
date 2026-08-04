@@ -38,35 +38,7 @@ navLinkItems.forEach(link => {
   });
 });
 
-const tabButtons = document.querySelectorAll('.tab-btn');
-const skillsColumn = document.querySelector('.skills-column');
-const educationPanel = document.querySelector('#education-panel');
 
-if (tabButtons.length && skillsColumn && educationPanel) {
-  const switchTab = (tab) => {
-    const showEducation = tab === 'education';
-
-    educationPanel.classList.toggle('show', showEducation);
-
-    tabButtons.forEach(button => {
-      const isActive = button.dataset.tab === tab;
-      button.classList.toggle('active', isActive);
-      button.setAttribute('aria-pressed', String(isActive));
-      button.setAttribute('aria-selected', String(isActive));
-      button.tabIndex = isActive ? 0 : -1;
-    });
-
-    const targetPanel = showEducation ? educationPanel : skillsColumn;
-    targetPanel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-    targetPanel.focus({ preventScroll: true });
-  };
-
-  tabButtons.forEach(button => {
-    button.addEventListener('click', () => switchTab(button.dataset.tab));
-  });
-
-  switchTab('skills');
-}
 
 const rotatingWords = document.querySelectorAll('.cd-words-wrapper b');
 
@@ -126,7 +98,7 @@ document.querySelector("form").addEventListener("submit", function(e){
         alert("Message sent successfully!");
 
     }).catch(() => {
-
+      
         alert("Failed to send message.");
 
     });
